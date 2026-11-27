@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday Deal Finder</title>
+<meta name="description" content="40 real Black Friday and Cyber Monday deals, each checked at its store on 27 November 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <p class="kicker">Black Friday · 27 Nov — Cyber Monday · 30 Nov 2026</p>
+  <h1>DealHound</h1>
+  <p class="tagline">Real deals, checked today — and an honest verdict on each one.</p>
+  <p id="stats" class="stats"></p>
+</header>
+
+<main>
+  <section id="controls" class="controls" aria-label="Find a deal">
+    <label class="search-label">Search
+      <input id="search" type="search" placeholder="Try “AirPods”, “TV”, “LEGO”…">
+    </label>
+    <div id="categories" class="chips" role="group" aria-label="Category"></div>
+    <div class="selects">
+      <label>Store
+        <select id="store">
+          <option value="All">All stores</option>
+        </select>
+      </label>
+      <label>Minimum discount
+        <select id="min-discount">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Verdict
+        <select id="verdict">
+          <option value="All">Any verdict</option>
+          <option value="REAL DEAL">Real deal</option>
+          <option value="SOLID PRICE">Solid price</option>
+          <option value="ROUTINE SALE">Routine sale</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="discount">Biggest discount</option>
+          <option value="saving">Biggest saving ($)</option>
+          <option value="price-low">Lowest price</option>
+          <option value="price-high">Highest price</option>
+        </select>
+      </label>
+    </div>
+  </section>
+
+  <p id="count-line" class="count-line"></p>
+  <section id="board" class="board" aria-live="polite"></section>
+  <section id="detail" class="detail-wrap" hidden></section>
+</main>
+
+<footer class="site-footer">
+  <h2>How these deals were checked</h2>
+  <p>Every deal on this page was found and checked by the site's maker on
+  27 November 2026, reading the price at the store or in a deals roundup that
+  names the store. Each card shows when its price was checked and where it was
+  read. Prices move fast on Black Friday — always check the price at checkout
+  before you buy.</p>
+  <p><strong>What the verdict means:</strong> <span class="verdict verdict-real">Real deal</span> —
+  a genuine low: a big cut or the lowest price tracked. <span class="verdict verdict-solid">Solid price</span> —
+  a real saving, but not a record low. <span class="verdict verdict-routine">Routine sale</span> —
+  a small cut; the sticker is bigger than the saving.</p>
+  <p class="fine">DealHound is an independent deal finder. Store names belong to their owners;
+  links go to the store's own search for the product. This site loads nothing from
+  the network and stores nothing about you.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
